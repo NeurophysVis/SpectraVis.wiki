@@ -2,7 +2,7 @@ This `.json` file contains information about each edge for a given subject and e
 +  **subjectID**: Identifying key for the subject
 +  **source**: Identifying key for one of the recording channel/sensors
 +  **target**: Identifying key for one of the recording channel/sensors
-+  **data**: An array of arrays (matrix) where each position corresponds to a time-frequency bin (or just a time bin in the case of correlation). The bin time-frequency value is defined in `visInfo.json`.
++  **data**: An array of arrays (matrix) where each position corresponds to a time-frequency bin (or just a time bin in the case of correlation). The bin time-frequency value is defined in [`visInfo.json`](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json#visinfojson).
 
 
 ````json
