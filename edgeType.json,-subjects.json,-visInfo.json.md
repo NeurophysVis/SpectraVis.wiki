@@ -66,7 +66,7 @@ Describes units and labels for time, frequency and brain regions.
 +  **fax**: frequency axis labels
 +  **tunits**: units for time
 +  **funits**: units for frequency
-+  **brainAreas**: an array of names for brain regions.
++  **brainRegions**: an array of names for brain regions.
 
 ````json
 {
@@ -74,7 +74,7 @@ Describes units and labels for time, frequency and brain regions.
 	"fax": [0.00,5.00,10.00],
 	"tunits": "ms",
 	"funits": "Hz",
-	"brainAreas": [
+	"brainRegions": [
 		"Rolandic",
 		"Auditory",
 		"aSMG"
