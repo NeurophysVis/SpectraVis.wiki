@@ -1,3 +1,4 @@
+## Directory structure
 SpectraVis expects the following file structure in order to run.
 
 ```
@@ -27,10 +28,14 @@ where:
 
 `main.js` and `vendor.js` contain all the javascript needed to run the application. `vendor.js` consists of external libraries needed to run the code in `main.js`.
 
+## Data Format
 All `.json` files should be placed in the DATA folder. You can find more information about each of these `.json` files in the wiki:
 +  [channels_(SUBJECTID).json](https://github.com/edeno/SpectraVis/wiki/channels_%28SUBJECTID%29.json)
 +  [edges_(SUBJECTID)_(EDGETYPEID).json](https://github.com/edeno/SpectraVis/wiki/edges_%28SUBJECTID%29_%28EDGETYPEID%29.json)
 +  [subjects.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json#subjectsjson)
 +  [visInfo.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json#visinfojson)
 +  [edgeTypes.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json#edgetypejson)
-+  [spectrogram_(SUBJECTID)_(CHANNELID).json](https://github.com/edeno/SpectraVis/wiki/spectrogram_%28SUBJECTID%29_%28CHANNELID%29.json)
++  [spectrogram_(SUBJECTID)_(CHANNELID).json](spectrogram_%28SUBJECTID%29_%28CHANNELID%29.json)
+
+## Is there an easy way to get my data from matlab to json?
+Yes! See [JSONlab](https://github.com/fangq/jsonlab) --- an tool to convert Matlab data structures into JSON files. See the [matlab](https://github.com/edeno/SpectraVis/tree/master/matlab) folder in SpectraVis for examples on how to convert data into the right format for SpectraVis.
