@@ -2,12 +2,12 @@ These three files define basic information for labeling.
 
 ## subjects.json
 This file gives information about the subject as well as the corresponding brain image.
-+  subjectID: corresponds to a unique identifying key for a subject
-+  brainFilename: name of associated brain image file
-+  brainXLim: array containing minimum and maximum x-coordinates for the brain image file. Defines a relative coordinate system.
-+  brainYLim: array containing minimum and maximum y-coordinates for the brain image file. Defines a relative coordinate system.
-+  brainXpixels: width of the brain image
-+  brainYpixels: height of the brain image
++  **subjectID**: corresponds to a unique identifying key for a subject
++  **brainFilename**: name of associated brain image file
++  **brainXLim**: array containing minimum and maximum x-coordinates for the brain image file. Defines a relative coordinate system.
++  **brainYLim**: array containing minimum and maximum y-coordinates for the brain image file. Defines a relative coordinate system.
++  **brainXpixels**: width of the brain image
++  **brainYpixels**: height of the brain image
 
 ````json
 [
@@ -32,12 +32,12 @@ This file gives information about the subject as well as the corresponding brain
 
 ## edgeType.json
 Gives information about the edge statistic.
-+  edgeStatID: unique identifying key for a particular edge statistic. No spaces preferred.
-+  edgeStatName: human readable label name for the edge statistic.
-+  isFreq: true/false logical indicating if the edge statistic is over time only (e.g. if the edge statistic is correlation set to false) or if it contains frequency information (such as coherence, set to true).
-+  isWeightedNetwork: true/false logical indicating if the edge statistic is a weighted network (set to true) or a binary network (set to false).
-+  units: describes the units of the edge statistic
-+  description: describes the statistic in more detail
++  **edgeStatID**: unique identifying key for a particular edge statistic. No spaces preferred.
++  **edgeStatName**: human readable label name for the edge statistic.
++  **isFreq**: true/false logical indicating if the edge statistic is over time only (e.g. if the edge statistic is correlation set to false) or if it contains frequency information (such as coherence, set to true).
++  **isWeightedNetwork**: true/false logical indicating if the edge statistic is a weighted network (set to true) or a binary network (set to false).
++  **units**: describes the units of the edge statistic
++  **description**: describes the statistic in more detail
 
 ````json
 [
@@ -59,3 +59,26 @@ Gives information about the edge statistic.
 	}
 ]
 ````
+
+## visInfo.json
+Describes units and labels for time, frequency and brain regions.
++  **tax**: time axis labels
++  **fax**: frequency axis labels
++  **tunits**: units for time
++  **funits**: units for frequency
++  **brainAreas**: an array of names for brain regions.
+
+````json
+{
+	"tax": [-400.00,-397.50,-395.00],
+	"fax": [0.00,5.00,10.00],
+	"tunits": "ms",
+	"funits": "Hz",
+	"brainAreas": [
+		"Rolandic",
+		"Auditory",
+		"aSMG"
+	]
+}
+````
+
