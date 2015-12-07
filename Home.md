@@ -23,7 +23,7 @@ where:
 
 +  **SUBJECTID** corresponds to a unique identifying key for a subject defined in `subjects.json`
 +  **EDGESTATID** corresponds to the unique identifying key for a given edge statistic defined in the `edgeTypes.json`
-+  **CHANNELID** corresponds to the unique identifying key for a sensor (e.g. an electrode).
++  **CHANNELID** corresponds to the unique identifying key for a channel/sensor (e.g. an electrode).
 
 You can find more information about each of these `.json` files in the wiki:
 +  [channels_(SUBJECTID).json](https://github.com/edeno/SpectraVis/wiki/channels_%28SUBJECTID%29.json)
