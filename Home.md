@@ -12,7 +12,7 @@ spectravis/
     brainImages/
       brainImage_(SUBJECTID).png
     channels_(SUBJECTID).json
-    edges_(SUBJECTID)_(EDGETYPEID).json
+    edges_(SUBJECTID)_(EDGESTATID).json
     spectrogram_(SUBJECTID)_(CHANNELID).json
     subjects.json
     visInfo.json
@@ -21,9 +21,9 @@ spectravis/
 
 where:
 
-+  **SUBJECTID** corresponds to a subject defined in subjects.json
-+  **EDGETYPEID** corresponds to the unique identifying variable name for a given edge statistic defined in the edgeTypes.json
-+  **CHANNELID** corresponds to the unique identifying name of a sensor (e.g. an electrode).
++  **SUBJECTID** corresponds to a unique identifying key for a subject defined in `subjects.json`
++  **EDGESTATID** corresponds to the unique identifying key for a given edge statistic defined in the `edgeTypes.json`
++  **CHANNELID** corresponds to the unique identifying key for a sensor (e.g. an electrode).
 
 You can find more information about each of these `.json` files in the wiki:
 +  [channels_(SUBJECTID).json](https://github.com/edeno/SpectraVis/wiki/channels_%28SUBJECTID%29.json)
