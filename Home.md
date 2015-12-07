@@ -29,6 +29,6 @@ You can find more information about each of these `.json` files in the wiki:
 +  [channels_(SUBJECTID).json](https://github.com/edeno/SpectraVis/wiki/channels_%28SUBJECTID%29.json)
 +  [edges_(SUBJECTID)_(EDGETYPEID).json](https://github.com/edeno/SpectraVis/wiki/edges_%28SUBJECTID%29_%28EDGETYPEID%29.json)
 +  [subjects.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json)
-+  [visInfo](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json)
++  [visInfo.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json)
 +  [edgeTypes.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json)
 +  [spectrogram_(SUBJECTID)_(CHANNELID).json](https://github.com/edeno/SpectraVis/wiki/spectrogram_%28SUBJECTID%29_%28CHANNELID%29.json)
