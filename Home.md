@@ -25,7 +25,9 @@ where:
 +  **EDGESTATID** corresponds to the unique identifying key for a given edge statistic defined in the `edgeTypes.json`
 +  **CHANNELID** corresponds to the unique identifying key for a channel/sensor (e.g. an electrode).
 
-You can find more information about each of these `.json` files in the wiki:
+`main.js` and `vendor.js` contain all the javascript needed to run the application. `vendor.js` consists of external libraries needed to run the code in `main.js`.
+
+All `.json` files should be placed in the DATA folder. You can find more information about each of these `.json` files in the wiki:
 +  [channels_(SUBJECTID).json](https://github.com/edeno/SpectraVis/wiki/channels_%28SUBJECTID%29.json)
 +  [edges_(SUBJECTID)_(EDGETYPEID).json](https://github.com/edeno/SpectraVis/wiki/edges_%28SUBJECTID%29_%28EDGETYPEID%29.json)
 +  [subjects.json](https://github.com/edeno/SpectraVis/wiki/edgeType.json,-subjects.json,-visInfo.json)
