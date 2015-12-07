@@ -1,3 +1,10 @@
+## Web Server
+In order for SpectraVis to load files, a web server is needed. You can run this on your local machine easily via python:
++  `python -m SimpleHTTPServer 8000 &` (in Python 2) or
++  `python -m http.server 8000 &` (in Python 3)
+
+This allows viewing of the application at [http://localhost:8000/](http://localhost:8000/) in your web browser. If you use npm to install SpectraVis, this will automatically come with tools to launch a local web server. If installing via npm, type `gulp` in the local directory and the visualization will appear at [http://localhost:8000/](http://localhost:8000/). It will also automatically update the visualizations based on changes you make locally.
+
 ## Directory structure
 SpectraVis expects the following file structure in order to run.
 
